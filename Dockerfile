@@ -3,7 +3,7 @@ FROM alpine:3.24
 LABEL maintainers="Vincent BESANCON <besancon.vincent@gmail.com>"
 
 # TTRSS upstream commit reference
-ARG TTRSS_COMMIT="7240fb5"
+ARG TTRSS_COMMIT="b4c5968"
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
